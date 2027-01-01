@@ -1,6 +1,7 @@
 # Local secrets / runtime config
 .config
 .config.ini
+config.ini
 
 # Python caches
 __pycache__/
